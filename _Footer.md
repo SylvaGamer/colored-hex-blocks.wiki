@@ -1,0 +1,1 @@
+<a href="https://github.com/ShadowDragonMinecraft/colored-hex-blocks/wiki/Recipes">Recipes</a>
